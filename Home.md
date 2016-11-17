@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SsCellFindTool v1.0.1
+# SsCellFindTool v1.0.2
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
